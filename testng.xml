@@ -1,0 +1,17 @@
+
+
+<suite name="NetworkInterceptorSuite"> 
+
+  <test name="InterceptorTest"> 
+
+    <classes> 
+
+      <class name="demo.NetworkInterceptorDemoTest"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 
+
+
